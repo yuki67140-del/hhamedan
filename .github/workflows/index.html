@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>همدان</title>
+    <link rel="stylesheet" href="./style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+     rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+
+     <!-- لودینگ -->
+    <div id="splash">
+    <img src="./images/logo.png" alt="">
+    <h2>همدان‌ گردی </h2>
+</div>
+
+    <nav>
+        <ul class="nav__links" id="nav__links">
+            <li>
+                <button class="btn">
+                    ارتباط با ما
+                    <i class="ri-arrow-left-line"></i>
+                </button>
+            </li>
+            <li>
+                <a href="#">خانه</a>
+            </li>
+            <li>
+                <a href="./darbarema.html">درباره ما</a>
+            </li>
+            <li>
+                <a href="#">تماس با ما</a>
+            </li>
+        </ul>
+        <div class="nav__header">
+            <div class="nav__logo">
+                <h2><a href="#">همدان </a></h2>
+            </div>
+            <div class="nav__menu__btn" id="menu-btn">
+                <i class="ri-menu-line"></i>
+            </div>
+        </div>
+    </nav>   
+    <!-- header -->
+     <header class="section__container header__container" id="home">
+        <div class="decore"><img src="./images/paszamine-01.png" alt="decore"></div>
+        <div class="header__content">
+            <h1>
+   همدان پایتخت تاریخ و تمدن ایران            </h1>
+            <p class="section__des">
+                    همدان، یکی از قدیمی‌ترین شهرهای جهان، با جاذبه‌های تاریخی، فرهنگی و طبیعی، مقصدی جذاب برای علاقه‌مندان به تاریخ، معماری و طبیعت است.
+            </p>
+                 <button class="btn" onclick="document.getElementById('places').scrollIntoView({behavior:'smooth'});">
+                     جاذبه‌های گردشگری
+                </button>
+        </div>
+        <div class="header__image">
+            <img src="./images/aramgah-01.png" alt="">
+       
+        </div>
+     </header>
+
+
+     
+     <!-- جاذبه های گردشگری-->
+     <section class="places" id="places">
+  
+    <div class="place-card">
+        <img src="./images/alisadr.jpg" alt="غار علیصدر">
+
+        <div class="place-content">
+            <h3>غار علیصدر</h3>
+
+            <p>
+                غار علیصدر یکی از بزرگ‌ترین غارهای آبی جهان است که هر سال
+                گردشگران زیادی برای قایق‌سواری و بازدید از آن به همدان سفر
+                می‌کنند.
+            </p>
+
+            <button class="btn">بیشتر بخوانید</button>
+        </div>
+    </div>
+
+    <div class="place-card">
+        <img src="./images/alavian.PNG" alt="گنبد علویان">
+
+        <div class="place-content">
+            <h3>گنبد علویان</h3>
+
+            <p>
+                گنبد علویان یکی از آثار تاریخی ارزشمند همدان است که به دلیل
+                معماری زیبای دوره سلجوقیان شهرت دارد.
+            </p>
+
+            <button class="btn">بیشتر بخوانید</button>
+
+            
+
+
+        </div>
+        
+    </div>
+    <div class="place-card">
+    <img src="./images/boali.PNG" alt="آرامگاه بوعلی سینا">
+
+    <div class="place-content">
+        <h3>آرامگاه بوعلی سینا</h3>
+
+        <p>
+            آرامگاه بوعلی سینا، محل دفن دانشمند بزرگ ایرانی، یکی از مشهورترین
+            جاذبه‌های تاریخی همدان است که با معماری زیبا و موزه‌ای ارزشمند،
+            سالانه میزبان گردشگران بسیاری است.
+        </p>
+
+        <button class="btn">بیشتر بخوانید</button>
+    </div>
+</div>
+
+<div class="place-card">
+    <img src="./images/katibe.jpg" alt="کتیبه‌های گنجنامه">
+
+    <div class="place-content">
+        <h3>کتیبه‌های گنجنامه</h3>
+
+        <p>
+            کتیبه‌های گنجنامه از آثار ارزشمند دوران هخامنشی هستند که در دامنه
+            کوه الوند قرار گرفته‌اند و در کنار آبشار گنجنامه، یکی از محبوب‌ترین
+            مقاصد گردشگری همدان به شمار می‌روند.
+        </p>
+
+        <button class="btn">بیشتر بخوانید</button>
+
+        
+    </div>
+</div>
+
+<div class="place-card">
+    <img src="./images/tape.jpg" alt="تپه هگمتانه">
+
+    <div class="place-content">
+        <h3>تپه هگمتانه</h3>
+
+        <p>
+            تپه هگمتانه از مهم‌ترین محوطه‌های باستانی ایران است که بقایای شهر باستانی هگمتانه را در خود جای داده و یکی از قدیمی‌ترین مراکز تمدنی جهان به شمار می‌رود.
+        </p>
+
+        <button class="btn">بیشتر بخوانید</button>
+    </div>
+</div>
+
+<div class="place-card">
+    <img src="./images/emamzade" alt="امامزاده عبدالله">
+
+    <div class="place-content">
+        <h3>امامزاده عبدالله</h3>
+
+        <p>
+            این زیارتگاه تاریخی و مذهبی در دامنه کوه الوند قرار دارد و به دلیل فضای معنوی و طبیعت زیبای اطرافش، یکی از مکان‌های محبوب گردشگری مذهبی همدان است.
+        </p>
+
+        <button class="btn">بیشتر بخوانید</button>
+    </div>
+</div>
+
+
+<div class="place-card">
+    <img src="./images/babataher.PNG" alt="آرامگاه باباطاهر">
+
+    <div class="place-content">
+        <h3>آرامگاه باباطاهر</h3>
+
+        <span class="place-city">همدان</span>
+
+        <p>
+            آرامگاه باباطاهر عارف و شاعر معروف ایرانی یکی از مهم‌ترین جاذبه‌های فرهنگی همدان است که با معماری زیبا و فضای آرامش‌بخش، گردشگران زیادی را جذب می‌کند.
+        </p>
+
+        <button class="btn">بیشتر بخوانید</button>
+    </div>
+</div>
+
+<div class="place-card">
+    <img src="./images/mirreza.PNG" alt="آرامگاه میررضی آرتیمانی">
+    <div class="place-content">
+        <h3>آرامگاه میررضی آرتیمانی</h3>
+        <p>تویسرکان</p>
+        <p>
+            این آرامگاه در شهر تویسرکان قرار دارد و مربوط به شاعر و عارف معروف دوره صفوی است. فضای آرام و طبیعت اطراف آن، این مکان را به یک جاذبه فرهنگی و معنوی تبدیل کرده است.
+        </p>
+
+        <button class="btn">بیشتر بخوانید</button>
+    </div>
+</div>
+
+<div class="place-card">
+    <img src="./images/gamasyab.jpg" alt="سراب گاماسیاب">
+
+    <div class="place-content">
+        <h3>سراب گاماسیاب</h3>
+        <p>نهاوند</p>
+
+        <p>
+            سراب گاماسیاب یکی از پرآب‌ترین چشمه‌های ایران است که در نهاوند قرار دارد و طبیعتی بسیار سرسبز و دیدنی دارد.
+        </p>
+
+        <button class="btn">بیشتر بخوانید</button>
+    </div>
+</div>
+
+<div class="place-card">
+    <img src="./images/farsban.PNG" alt="سراب فارسبان">
+
+    <div class="place-content">
+        <h3>سراب فارسبان</h3>
+        <p>نهاوند</p>
+
+        <p>
+            یکی از زیباترین مناطق طبیعی نهاوند با چشمه‌ها و فضای بسیار آرامش‌بخش که مخصوص گردش و طبیعت‌گردی است.
+        </p>
+
+        <button class="btn">بیشتر بخوانید</button>
+    </div>
+</div>
+
+
+
+<div class="place-card">
+    <img src="./images/bammalayer.PNG" alt="بام ملایر">
+
+    <div class="place-content">
+        <h3>بام ملایر</h3>
+        <p>ملایر</p>
+
+        <p>
+            یکی از زیباترین نقاط تفریحی ملایر که چشم‌انداز فوق‌العاده‌ای از شهر دارد و برای شب‌گردی بسیار محبوب است.
+        </p>
+
+        <button class="btn">بیشتر بخوانید</button>
+    </div>
+</div>
+
+
+</section>
+
+<!--    توضیحات بیشتر جاذبه های گردشگری -->
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <span class="close">&times;</span>
+
+        <img id="modal-img" src="" alt="">
+
+        <h2 id="modal-title"></h2>
+
+        <p id="modal-text"></p>
+
+    </div>
+
+</div>
+
+<!-- داشبورد تعداد جاذبه و نظرات -->
+<section class="dashboard">
+
+    <div class="dash-card">
+        <h3>🏛 جاذبه‌ها</h3>
+        <p id="totalPlaces">0</p>
+    </div>
+    <div class="dash-card">
+        <h3>💬 نظرات</h3>
+        <p id="totalComments">0</p>
+    </div>
+</section>
+
+
+<!-- نقشه -->
+<div id="map"></div>
+
+
+<!-- نظردهی -->
+<div class="comment-box">
+    <h2>نظرات کاربران</h2>
+
+    <input type="text" id="name" placeholder="نام شما">
+
+    <textarea id="comment" placeholder="نظر خود را بنویسید"></textarea>
+
+    <button onclick="addComment()">ثبت نظر</button>
+
+    <div id="comments"></div>
+</div>
+
+
+<!-- دکمه همدان همسفر -->
+
+<button id="chatBtn" class="chat-btn">
+    <img src="./images/robat-01.png" alt="همدان همسفر">
+</button>
+<div class="chat-box" id="chatBox">
+
+    <div class="chat-header">
+         همدان همسفر 
+    </div>
+
+    <div class="chat-body" id="chatBody">
+
+        <div class="bot">
+            سلام 👋
+            <br>
+           چطور میتونم کمکتون کنم؟
+        </div>
+
+        <button class="option" onclick="showAnswer('history')">
+            🏛 جای تاریخی کجا برم؟
+        </button>
+
+        <button class="option" onclick="showAnswer('nature')">
+            🌳 طبیعت کجا زیباتره؟
+        </button>
+
+        <button class="option" onclick="showAnswer('food')">
+           🍽 غذای محلی چی بگیرم؟
+        </button>
+
+        <button class="option" onclick="showAnswer('photo')">
+            📸 بهترین مکان برای عکاسی کجاست؟
+        </button>
+
+    </div>
+
+</div>
+
+<!-- برنامه ریز -->
+<button class="btn" id="openPlannerBtn">
+    <img src="./images/clock-01.png" alt="برنامه‌ریز">
+     <span>برنامه‌ریز سفر</span>
+</button>
+
+<div class="planner" id="planner">
+
+    <div class="planner-box">
+
+        <button class="close-planner" id="closePlanner">✖</button>
+
+        <h2>🧭 برنامه‌ریز سفر همدان</h2>
+
+        <p>چقدر زمان داری؟</p>
+        <select id="time">
+            <option value="2h">۲ ساعت</option>
+            <option value="half">نصف روز</option>
+            <option value="full">یک روز کامل</option>
+        </select>
+
+        <p>نوع علاقه؟</p>
+        <select id="type">
+            <option value="history">تاریخی</option>
+            <option value="nature">طبیعی</option>
+            <option value="family">خانوادگی</option>
+            <option value="photo">عکاسی</option>
+        </select>
+
+        <button class="btn" id="makePlan">ساخت برنامه ✨</button>
+
+        <div class="result" id="result"></div>
+
+    </div>
+
+</div>
+
+
+
+    <script src="./script.js"></script>
+</body>
+</html>

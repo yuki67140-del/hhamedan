@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>درباره ما</title>
+    <link rel="stylesheet" href="./darbarema.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+     rel="stylesheet"
+    />
+</head>
+<body>
+    <nav>
+        <ul class="nav__links" id="nav__links">
+            <li>
+                <button class="btn">
+                    ارتباط با ما
+                    <i class="ri-arrow-left-line"></i>
+                </button>
+            </li>
+            <li>
+                <a href="./index.html">خانه</a>
+            </li>
+            <li>
+                <a href="#">درباره ما</a>
+            </li>
+            <li>
+                <a href="#">تماس با ما</a>
+            </li>
+        </ul>
+        <div class="nav__header">
+            <div class="nav__logo">
+                <h2><a href="#">همدان </a></h2>
+            </div>
+            <div class="nav__menu__btn" id="menu-btn">
+                <i class="ri-menu-line"></i>
+            </div>
+        </div>
+    </nav>  
+
+        
+
+<!-- درباره ما -->
+<section class="about">
+
+    <h4>درباره ما</h1>
+
+    <p>
+        وب‌سایت همدان با هدف معرفی جاذبه‌های گردشگری، آثار تاریخی، فرهنگ،
+        غذاهای محلی و مکان‌های دیدنی استان همدان طراحی شده است.
+        هدف ما این است که اطلاعاتی کامل و کاربردی در اختیار گردشگران و
+        علاقه‌مندان قرار دهیم تا بتوانند سفری بهتر و لذت‌بخش‌تر به این شهر
+        تاریخی داشته باشند.
+    </p>
+
+    <div class="about-box">
+        <h2>هدف ما</h2>
+        <p>
+            هدف ما معرفی زیبایی‌های طبیعی، تاریخی و فرهنگی همدان و کمک به
+            گردشگران برای آشنایی بیشتر با این شهر است. تلاش کرده‌ایم اطلاعات
+            مورد نیاز را به شکلی ساده و منظم در اختیار کاربران قرار دهیم.
+        </p>
+    </div>
+
+    <div class="about-box">
+        <h2>چرا همدان؟</h2>
+        <p>
+            همدان یکی از قدیمی‌ترین شهرهای جهان و نخستین پایتخت ایران است.
+            وجود آثار تاریخی ارزشمند، طبیعت زیبا، آب‌وهوای دلپذیر و فرهنگ
+            غنی، این شهر را به یکی از مهم‌ترین مقاصد گردشگری کشور تبدیل کرده
+            است.
+        </p>
+    </div>
+
+</section>
+
+<!-- اعضای تیم -->
+<section class="team">
+
+    <h2>اعضای تیم</h2>
+
+    <div class="team-container">
+
+        <div class="team-card">
+            <img src="./images/alienGreen_front.png" alt="">
+            <h3>سیده زهرا سیدی گلبیز</h3>
+            <p>یازدهم شبکه و نرم افزار</p>
+        </div>
+
+        <div class="team-card">
+            <img src="./images/alienPink_front.png" alt="">
+            <h3>ثمین زرین فر</h3>
+            <p>یازدهم شبکه و نرم افزار</p>
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+    <script>
+        
+        const menubtn=document.getElementById("menu-btn");
+        const nav__links=document.getElementById("nav__links");
+        menubtn.addEventListener("click", ()=>{
+            nav__links.classList.toggle("open");
+        })
+
+    </script>
+    </body>
+    </html>
+
+<!-- 
+        <header class="section__container header__container" id="home">
+        <div class="decore"><img src="./paszamine-01.png" alt="decore"></div>
+        <div class="header__content">
+            <h1>
+   درباره ما           
+            </h1>
+            <p class="section__des">
+هدف ما معرفی زیبایی‌ها، آثار تاریخی، جاذبه‌های طبیعی و مکان‌های دیدنی استان همدان به زبانی ساده و کاربردی است. تلاش می‌کنیم اطلاعاتی دقیق و به‌روز در اختیار علاقه‌مندان به سفر قرار دهیم تا بتوانند با آگاهی بیشتری برای بازدید از این شهر تاریخی برنامه‌ریزی کنند.
+            </p>
+
+            </div>
+             <div class="header__image">
+            <img src="./aramgah-01.png" alt="">
+        </div> -->
